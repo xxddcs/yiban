@@ -1,0 +1,56 @@
+{
+    "Forms": [
+        {
+            "UserInfo": {
+                "NickName": "nickname",
+                "Mobile": "mobile",
+                "Password": "password"
+            },
+            "FormInfo": {
+                "AddressInfo1": {
+                    "location1": "location1",
+                    "location2": "location2",
+                    "location3": "location3"
+                },
+                "AddressInfo2": {
+                    "name": "name",
+                    "location": "longitude,latitude",
+                    "address": "address"
+                }
+            }
+        },
+        {
+            "UserInfo": {
+                "NickName": "nickname",
+                "Mobile": "mobile",
+                "Password": "password"
+            },
+            "FormInfo": {
+                "AddressInfo1": {
+                    "location1": "location1",
+                    "location2": "location2",
+                    "location3": "location3"
+                },
+                "AddressInfo2": {
+                    "name": "name",
+                    "location": "longitude,latitude",
+                    "address": "address"
+                }
+            }
+        }
+    ],
+    "address": {
+        "mobile": "mobile",
+        "password": "password",
+        "month": "8",
+        "day": "31"
+    },
+    "EmailInfo": {
+        "displayName": "displayname",
+        "senderEmail": "senderemail",
+        "password": "password"
+    },
+    "ToList": {
+        "Rekord": "receiveremail"
+    }
+}
